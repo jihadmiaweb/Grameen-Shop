@@ -1,4 +1,6 @@
 
+import Minemenu from "@/components/public/minumenu";
+import Navber from "@/components/public/Navber";
 import { MapPin } from "lucide-react";
 import Link from "next/link";
 
@@ -19,7 +21,8 @@ function PublicHeader() {
                     </div>
                 </div>
             </div>
-
+            <Minemenu />
+            <Navber />
         </>
     );
 }
