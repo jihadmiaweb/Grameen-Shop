@@ -44,7 +44,7 @@ function SearchForm() {
                     placeholder="Search products..."
                     value={valoue}
                     onChange={(e) => setvaloue(e.target.value)}
-                    className="w-140 border-primary border-2 pr-10"
+                    className="w-100 border-primary border-2 pr-10"
                 />
 
                 {valoue.length > 0 ?
