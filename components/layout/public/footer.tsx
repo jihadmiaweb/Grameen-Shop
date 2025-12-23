@@ -1,6 +1,8 @@
 function PublicFooter() {
     return (
-        <div>Public footer</div>
+        <div>
+            <h1>jihad</h1>
+        </div>
     );
 }
 
